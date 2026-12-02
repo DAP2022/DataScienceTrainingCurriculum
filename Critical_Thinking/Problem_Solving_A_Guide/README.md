@@ -25,7 +25,7 @@ The course integrates **four** complementary frameworks: **Kahneman's System 1/S
 ## Course Audience
 Members of the biomedical research community, including scientists, trainees, clinicians, educators, and professional staff, who are interested in **practical frameworks for reasoning, decision-making, and the responsible use of Ai.**
 
-## Lecture notes for 3-day Workshop
+## Lecture notes for 4-day Workshop
 (This will eventually be expanded into a 12.5-hour course across 5 days)
 - [Module 1](Content/Module_1_Dec2026.pdf)
 - [Module 2](Content/Module_2_Dec2026.pdf)
