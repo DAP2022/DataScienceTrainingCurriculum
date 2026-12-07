@@ -1,5 +1,7 @@
 **Homework, Day 4**
-- A **peer-reviewed** Personal Heuristic Protocol
+- A **peer-reviewed** Personal Heuristic Protocol. In class, we will do the following:
+  - Develop and Pair-Share a practical checklist or decision process incorporating cognitive safeguards, assumption testing, evidence evaluation, and falsification checks.
+
 ---------
 - Revised, final hospital Ai adoption recommendation. ):
   - Revisit initial recommendation
