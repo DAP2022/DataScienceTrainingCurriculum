@@ -2,13 +2,7 @@
 - What assumption did you make this week, in your research or clinical work, **about the data you were working with**? Was it justified?
 -------
 
-- **Mini-Case Study, Day 3:** Hospital considering adoption of an Ai diagnostic system (introduced in class). Audit the data of your recommendation. Revisit your Day 1 Recommendation: 
-1.	What was your recommendation?
-2.	What was your confidence? 
-3.	What assumptions were embedded in it? 
-4.	What evidence would change it?
-
- - **Mini-Case Study. Day 2:** Hospital considering adoption of an Ai diagnostic system (introduced in class).
+- **Mini-Case Study, Day 3:** Hospital considering adoption of an Ai diagnostic system (introduced in class). 
    - Apply PPDAC to evaluate the system's training data, target population, performance metrics, confounding, external validity, and proposed clinical use. Revise the recommendation and confidence assessment.
 
 |Checkpoint| Option (A-D)| Confidence (0-100%)|Strongest reasons | What would change my mind?| Biggest unknown| 
