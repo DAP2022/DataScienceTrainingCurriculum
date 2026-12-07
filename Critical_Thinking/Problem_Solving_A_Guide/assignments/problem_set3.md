@@ -9,7 +9,7 @@
 4.	What evidence would change it?
 
  - **Mini-Case Study. Day 2:** Hospital considering adoption of an Ai diagnostic system (introduced in class).
-  1. Audit the reasoning for your recommendation yesterday.
+  1. Introduce Popperian falsification and the distinction between testing and confirming hypotheses. Audit your Hospital Ai adoption initial recommendation with Paul-Elder and Polya.
 
 |Checkpoint| Option (A-D)| Confidence (0-100%)|Strongest reasons | What would change my mind?| Biggest unknown| 
 |:----:|:----:|:----:|:----:|:----:|:-----:|
