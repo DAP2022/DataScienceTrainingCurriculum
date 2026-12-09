@@ -5,7 +5,7 @@
 - **Mini-Case Study, Day 3:** Hospital considering adoption of an Ai diagnostic system (introduced in class). 
    - Apply PPDAC to evaluate the system's training data, target population, performance metrics, confounding, external validity, and proposed clinical use. Revise the recommendation and confidence assessment.
 
-|Checkpoint| Option (A-D)| Confidence (0-100%)|Strongest reasons | What would change my mind?| Biggest unknown| 
+|Checkpoint| Option (A-D)| Confidence (0-100%)|Strongest (Day 1)/weakest (Day 2) reasons | What would change my mind?| Biggest unknown| 
 |:----:|:----:|:----:|:----:|:----:|:-----:|
 |Day 1||||||
 |Day 2||||||
