@@ -28,7 +28,7 @@
 5. **Specific for day 1**: Explain in one or two lines: were you mostly in System 1 or System 2 when you chose? What gave it away?
 6. Fill in the following table, for day 1: 
 
-|Checkpoint| Option (A-D)| Confidence (0-100%)|Strongest reasons | What would change my mind?| Biggest unknown| 
+|Checkpoint| Option (A-D)| Confidence (0-100%)|Strongest (Day 1)/weakest (Day 2) reasons | What would change my mind?| Biggest unknown| 
 |:----:|:----:|:----:|:----:|:----:|:-----:|
 |**Day 1**||||||
 |Day 2||||||
