@@ -4,19 +4,21 @@ Regardless of your specific domain (i.e. business, science, social sciences), Da
 
 <img width="1261" height="666" alt="Screenshot 2026-05-19 at 3 40 22 PM" src="https://github.com/user-attachments/assets/35b87cbe-a3d4-45e3-82cb-0e0f77f72ce4" />
 
-### 1. The purpose of education is to develop human capacity for independent judgment.
+### 1. The purpose of education & training is to develop human capacity for independent judgment.
 
 Education should build the knowledge, mental models, critical reasoning, and metacognitive abilities that allow people to understand complex problems, evaluate evidence, challenge authoritative answers, revise their beliefs, and act responsibly. It should also teach learners to extend their capabilities through collaboration with other people and with machines.
-- Education therefore has both an individual and a collective responsibility: to develop capable people today while cultivating the conditions through which capable people can continue to develop tomorrow.
+- Education therefore has both an individual and a collective responsibility: to develop capable people today while cultivating the conditions through which capable people can continue to develop tomorrow. After all, the super power of human beings *is* working in groups. 
 - Technology should remove unnecessary barriers to learning, but it should not remove the cognitive work through which learners become capable of thinking without it.
 - The defining educational question of the Ai-augmented era: Does this system produce people capable of knowing, judging, troubleshooting, and advancing the field when existing tools, models, and assumptions fail?
 - You can learn more about my approach to cultivating intellectual agency here: [Danni's 2026 Ai-Augmentation Necessary Skills Manifesto](Presgraves_Education_Vision_2026.pdf)
+
 -----------------
 <h3 align="center"> Ai magnifies capability, not its absence. </h3>
 
-### 2. Like any *Force Multiplier*, when the base is zero, the product is zero. Foundational competence is the prerequisite for amplification!
+### 2. Foundational competence is the prerequisite for amplification!
 
-**Processing, modeling, and interpreting** the data requires skills from *three* general disciplines + your domain: 
+- **Like any *Force Multiplier*, when the base is zero, the product is zero.** 
+- **Processing, modeling, and interpreting** the data requires skills from *three* general disciplines + your domain: 
 
 1. [Programming](./programming/index.md)
 2. [Statistics](./Biostatistics/index.md) & (a little) [Linear Algebra](Biostatistics/Linear_Algebra_Workshop)
@@ -44,8 +46,7 @@ We will:
 - a **monthly book club** accessible books that all broadly about Ai. Here is an annotated list of the type of books that we will read together: [Popular Accessible Books with Short Summary Thoughts](Other_DS_Initiatives/Popular_AI_Books_Github.pdf).
 
 **Continue (year 3):**
-- post an application (Anticipated: October) for the **2027 JAX Data Science Training Fellows**;
+- post an application (Anticipated: October) for the **2027 JAX Data Science Training Fellows** and **Foundational Pedagogy Workshop Series**;
 - advertise the 3rd "Biomedical Data Science in Context" two-week, residential 'bootcamp' that will occur with Colby College in January 2027.
   
-Syllabuses for these activities will be found on [Other_DS_Initiatives](Other_DS_Initiatives/index.md) in mid-September. 
-
+Syllabuses for these activities will be found on [Other_DS_Initiatives](Other_DS_Initiatives/index.md) in early 2027. 
