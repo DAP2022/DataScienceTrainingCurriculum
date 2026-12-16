@@ -1,4 +1,4 @@
-# <h3 align="center">Data Science Training Curriculum</h3>
+# Data Science Training Curriculum
 
 Regardless of your specific domain (i.e. business, science, social sciences), Data Science allows the transduction of **raw data** into actionable **wisdom**.
 
@@ -23,6 +23,7 @@ Education should build the knowledge, mental models, critical reasoning, and met
 1. [Programming](./programming/index.md)
 2. [Statistics](./Biostatistics/index.md) & (a little) [Linear Algebra](Biostatistics/Linear_Algebra_Workshop)
 3. [Critical Thinking & Communication](./Critical_Thinking/index.md)
+   
 -----------------
 
 ### 3. The general pillars necessary to transform from simply having data to becoming an Ai-enabled workforce: 
