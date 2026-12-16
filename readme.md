@@ -46,7 +46,7 @@ We will:
 - a **monthly book club** accessible books that all broadly about Ai. Here is an annotated list of the type of books that we will read together: [Popular Accessible Books with Short Summary Thoughts](Other_DS_Initiatives/Popular_AI_Books_Github.pdf).
 
 **Continue (year 3):**
-- post an application (Anticipated: October) for the **2027 JAX Data Science Training Fellows**;
+- post an application (Anticipated: October) for the **2027 JAX Data Science Training Fellows** and **Foundational Pedagogy Workshop Series**;
 - advertise the 3rd "Biomedical Data Science in Context" two-week, residential 'bootcamp' that will occur with Colby College in January 2027.
   
 Syllabuses for these activities will be found on [Other_DS_Initiatives](Other_DS_Initiatives/index.md) in mid-September. 
