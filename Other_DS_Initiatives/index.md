@@ -1,7 +1,7 @@
 # <h3 align="center"> Additional JAX Data Science Training Initiatives </h3>
 There are several additional Data Science Initiatives at JAX. In this folder, you will find the syllabuses and additional information for programs as they become available. 
 
-1. **Biomedical Data Science in Context (BDSiC)**: This is a two-week residential program that is aimed at undergraduates. You will find the *proposed* syllabus for the January 2027 iteration [here](BDSiC_Syllabus_2027.docx).
+1. **Biomedical Data Science in Context (BDSiC)**: This is a two-week residential program that is aimed at undergraduates. You will find the *proposed* syllabus for the January 2027 iteration [here](BDSiC/BDSiC_2027.docx).
    
 2. **Monthly Data Science Lunch-and-Learn**: This will feature short presentations and hands-on activities in the realm of Data Science, and Ai literacy & fluency. A proposed schedule will be uploaded here in the Fall of 2026.
    
