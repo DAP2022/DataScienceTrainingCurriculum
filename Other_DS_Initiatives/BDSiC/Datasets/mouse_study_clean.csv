@@ -1,0 +1,161 @@
+Mouse_ID,Mouse_Strain,Treatment_Group,Batch,Body_Weight_g,Gene_Expression,Assay_status,Response_Day28
+M001,Strain A,Control,Batch 1,24.2,4.93,Passed,Responder
+M002,Strain A,Control,Batch 1,19.7,6.18,Passed,Non-responder
+M003,Strain A,Control,Batch 1,,4.56,Passed,Non-responder
+M004,Strain A,Control,Batch 1,21.9,5.21,Passed,Non-responder
+M005,Strain A,Control,Batch 1,23.5,5.39,Passed,Non-responder
+M006,Strain A,Control,Batch 1,25.8,4.23,Passed,Responder
+M007,Strain A,Control,Batch 1,22.2,4.92,Passed,Non-responder
+M008,Strain A,Control,Batch 1,24.9,6.22,Passed,Non-responder
+M009,Strain A,Control,Batch 1,23.7,3.89,Passed,Responder
+M010,Strain A,Control,Batch 1,24.3,5.65,Passed,Responder
+M011,Strain A,Control,Batch 1,26.7,4.8,Passed,Non-responder
+M012,Strain A,Control,Batch 1,23.1,6.39,Passed,Responder
+M013,Strain A,Control,Batch 1,21.5,5.23,Passed,Non-responder
+M014,Strain A,Control,Batch 1,25.3,5.67,Passed,Non-responder
+M015,Strain A,Control,Batch 1,24.7,4.01,Passed,Non-responder
+M016,Strain A,Control,Batch 1,22.6,4.56,Passed,Non-responder
+M017,Strain A,Control,Batch 1,21.2,5.18,Passed,Non-responder
+M018,Strain A,Control,Batch 1,21.5,4.71,Passed,Responder
+M019,Strain A,Control,Batch 1,22.6,4.71,Passed,Non-responder
+M020,Strain A,Control,Batch 1,22.4,3.89,Passed,Responder
+M021,Strain A,Control,Batch 2,22.9,5.21,Passed,Non-responder
+M022,Strain A,Control,Batch 2,20.9,6.0,Passed,Non-responder
+M023,Strain A,Control,Batch 2,25.2,4.46,Passed,Non-responder
+M024,Strain A,Control,Batch 2,23.2,5.55,Passed,Non-responder
+M025,Strain A,Control,Batch 2,21.1,4.77,Passed,Non-responder
+M026,Strain A,Control,Batch 2,25.1,4.27,Passed,Responder
+M027,Strain A,Control,Batch 2,26.0,4.57,Passed,Responder
+M028,Strain A,Control,Batch 2,30.0,4.67,Passed,Non-responder
+M029,Strain A,Control,Batch 2,24.3,4.81,Passed,Non-responder
+M030,Strain A,Control,Batch 2,25.8,,Failed,Non-responder
+M031,Strain A,Control,Batch 2,26.3,4.54,Passed,Non-responder
+M032,Strain A,Control,Batch 2,21.9,4.97,Passed,Responder
+M033,Strain A,Control,Batch 2,24.7,4.37,Passed,Non-responder
+M034,Strain A,Control,Batch 2,26.3,4.33,Passed,Responder
+M035,Strain A,Control,Batch 2,25.9,5.24,Passed,Non-responder
+M036,Strain A,Control,Batch 2,24.2,5.08,Passed,Non-responder
+M037,Strain A,Control,Batch 2,27.6,,Failed,Responder
+M038,Strain A,Control,Batch 2,22.9,5.71,Passed,Non-responder
+M039,Strain A,Control,Batch 2,28.4,,Failed,Non-responder
+M040,Strain A,Control,Batch 2,24.3,4.34,Passed,Non-responder
+M041,Strain A,Drug X,Batch 1,22.7,5.72,Passed,Responder
+M042,Strain A,Drug X,Batch 1,21.7,5.48,Passed,Responder
+M043,Strain A,Drug X,Batch 1,28.7,4.74,Passed,Responder
+M044,Strain A,Drug X,Batch 1,28.5,4.93,Passed,Non-responder
+M045,Strain A,Drug X,Batch 1,23.1,6.48,Passed,Responder
+M046,Strain A,Drug X,Batch 1,26.7,5.78,Passed,Responder
+M047,Strain A,Drug X,Batch 1,24.0,6.16,Passed,Responder
+M048,Strain A,Drug X,Batch 1,19.9,5.26,Passed,Non-responder
+M049,Strain A,Drug X,Batch 1,25.2,4.93,Passed,Non-responder
+M050,Strain A,Drug X,Batch 1,18.1,6.79,Passed,Non-responder
+M051,Strain A,Drug X,Batch 1,23.1,,Failed,Responder
+M052,Strain A,Drug X,Batch 1,18.2,6.65,Passed,Non-responder
+M053,Strain A,Drug X,Batch 1,20.1,5.91,Passed,Non-responder
+M054,Strain A,Drug X,Batch 1,24.8,6.06,Passed,Responder
+M055,Strain A,Drug X,Batch 1,24.6,5.79,Passed,Non-responder
+M056,Strain A,Drug X,Batch 1,26.9,5.31,Passed,Non-responder
+M057,Strain A,Drug X,Batch 1,24.4,6.29,Passed,Responder
+M058,Strain A,Drug X,Batch 1,25.7,5.77,Passed,Responder
+M059,Strain A,Drug X,Batch 1,22.2,6.26,Passed,Non-responder
+M060,Strain A,Drug X,Batch 1,23.8,6.34,Passed,Responder
+M061,Strain A,Drug X,Batch 2,24.1,5.19,Passed,Responder
+M062,Strain A,Drug X,Batch 2,20.7,5.65,Passed,Non-responder
+M063,Strain A,Drug X,Batch 2,22.9,6.27,Passed,Responder
+M064,Strain A,Drug X,Batch 2,23.2,5.97,Passed,Non-responder
+M065,Strain A,Drug X,Batch 2,24.9,,Failed,Non-responder
+M066,Strain A,Drug X,Batch 2,24.0,5.86,Passed,Responder
+M067,Strain A,Drug X,Batch 2,27.0,5.06,Passed,Non-responder
+M068,Strain A,Drug X,Batch 2,23.7,5.33,Passed,Non-responder
+M069,Strain A,Drug X,Batch 2,25.2,5.15,Passed,Non-responder
+M070,Strain A,Drug X,Batch 2,25.4,5.82,Passed,Non-responder
+M071,Strain A,Drug X,Batch 2,25.2,5.28,Passed,Non-responder
+M072,Strain A,Drug X,Batch 2,26.0,5.94,Passed,Non-responder
+M073,Strain A,Drug X,Batch 2,24.3,6.04,Passed,Responder
+M074,Strain A,Drug X,Batch 2,26.0,5.7,Passed,Responder
+M075,Strain A,Drug X,Batch 2,25.8,5.22,Passed,Non-responder
+M076,Strain A,Drug X,Batch 2,21.7,6.63,Passed,Non-responder
+M077,Strain A,Drug X,Batch 2,25.7,6.78,Passed,Non-responder
+M078,Strain A,Drug X,Batch 2,24.9,6.41,Passed,Responder
+M079,Strain A,Drug X,Batch 2,25.6,5.6,Passed,Responder
+M080,Strain A,Drug X,Batch 2,22.3,5.77,Passed,Non-responder
+M081,Strain B,Control,Batch 1,31.0,8.19,Passed,Non-responder
+M082,Strain B,Control,Batch 1,33.7,7.94,Passed,Responder
+M083,Strain B,Control,Batch 1,34.5,7.75,Passed,Non-responder
+M084,Strain B,Control,Batch 1,33.9,6.53,Passed,Responder
+M085,Strain B,Control,Batch 1,29.9,8.11,Passed,Responder
+M086,Strain B,Control,Batch 1,34.1,7.39,Passed,Non-responder
+M087,Strain B,Control,Batch 1,30.0,8.19,Passed,Non-responder
+M088,Strain B,Control,Batch 1,36.1,8.73,Passed,Non-responder
+M089,Strain B,Control,Batch 1,31.0,8.52,Passed,Non-responder
+M090,Strain B,Control,Batch 1,28.3,8.63,Passed,Responder
+M091,Strain B,Control,Batch 1,34.9,8.17,Passed,Responder
+M092,Strain B,Control,Batch 1,32.8,7.48,Passed,Responder
+M093,Strain B,Control,Batch 1,30.8,9.05,Passed,Responder
+M094,Strain B,Control,Batch 1,31.4,9.03,Passed,Non-responder
+M095,Strain B,Control,Batch 1,34.5,7.91,Passed,Non-responder
+M096,Strain B,Control,Batch 1,30.1,8.28,Passed,Non-responder
+M097,Strain B,Control,Batch 1,28.1,7.95,Passed,Non-responder
+M098,Strain B,Control,Batch 1,34.5,7.2,Passed,Non-responder
+M099,Strain B,Control,Batch 1,33.6,7.55,Passed,Non-responder
+M100,Strain B,Control,Batch 1,34.9,8.06,Passed,Non-responder
+M101,Strain B,Control,Batch 2,32.7,6.95,Passed,Non-responder
+M102,Strain B,Control,Batch 2,32.4,8.19,Passed,Responder
+M103,Strain B,Control,Batch 2,28.7,8.87,Passed,Non-responder
+M104,Strain B,Control,Batch 2,29.4,8.69,Passed,Non-responder
+M105,Strain B,Control,Batch 2,29.6,9.24,Passed,Non-responder
+M106,Strain B,Control,Batch 2,31.1,8.0,Passed,Responder
+M107,Strain B,Control,Batch 2,31.5,8.57,Passed,Non-responder
+M108,Strain B,Control,Batch 2,28.1,8.84,Passed,Non-responder
+M109,Strain B,Control,Batch 2,34.4,8.21,Passed,Non-responder
+M110,Strain B,Control,Batch 2,31.5,7.63,Passed,Non-responder
+M111,Strain B,Control,Batch 2,33.7,7.96,Passed,Responder
+M112,Strain B,Control,Batch 2,30.1,8.43,Passed,Non-responder
+M113,Strain B,Control,Batch 2,30.9,8.54,Passed,Non-responder
+M114,Strain B,Control,Batch 2,31.6,7.62,Passed,Responder
+M115,Strain B,Control,Batch 2,30.2,9.32,Passed,Non-responder
+M116,Strain B,Control,Batch 2,33.0,8.63,Passed,Responder
+M117,Strain B,Control,Batch 2,29.6,8.04,Passed,Responder
+M118,Strain B,Control,Batch 2,30.9,7.69,Passed,Non-responder
+M119,Strain B,Control,Batch 2,31.4,7.94,Passed,Non-responder
+M120,Strain B,Control,Batch 2,31.5,8.62,Passed,Non-responder
+M121,Strain B,Drug X,Batch 1,33.0,7.48,Passed,Responder
+M122,Strain B,Drug X,Batch 1,26.7,8.77,Passed,Responder
+M123,Strain B,Drug X,Batch 1,30.5,8.67,Passed,Non-responder
+M124,Strain B,Drug X,Batch 1,34.6,9.27,Passed,Responder
+M125,Strain B,Drug X,Batch 1,29.1,9.41,Passed,Responder
+M126,Strain B,Drug X,Batch 1,33.1,9.05,Passed,Non-responder
+M127,Strain B,Drug X,Batch 1,34.2,8.1,Passed,Responder
+M128,Strain B,Drug X,Batch 1,33.3,8.58,Passed,Non-responder
+M129,Strain B,Drug X,Batch 1,32.4,8.47,Passed,Responder
+M130,Strain B,Drug X,Batch 1,34.6,8.18,Passed,Responder
+M131,Strain B,Drug X,Batch 1,34.0,8.16,Passed,Responder
+M132,Strain B,Drug X,Batch 1,34.6,8.6,Passed,Responder
+M133,Strain B,Drug X,Batch 1,32.0,9.54,Passed,Responder
+M134,Strain B,Drug X,Batch 1,32.2,8.95,Passed,Responder
+M135,Strain B,Drug X,Batch 1,33.4,8.57,Passed,Responder
+M136,Strain B,Drug X,Batch 1,31.8,,Failed,Responder
+M137,Strain B,Drug X,Batch 1,26.5,8.75,Passed,Responder
+M138,Strain B,Drug X,Batch 1,28.4,8.68,Passed,Responder
+M139,Strain B,Drug X,Batch 1,30.2,9.25,Passed,Non-responder
+M140,Strain B,Drug X,Batch 1,33.7,8.31,Passed,Responder
+M141,Strain B,Drug X,Batch 2,31.5,8.12,Passed,Responder
+M142,Strain B,Drug X,Batch 2,25.9,8.85,Passed,Non-responder
+M143,Strain B,Drug X,Batch 2,30.6,9.13,Passed,Non-responder
+M144,Strain B,Drug X,Batch 2,31.5,8.03,Passed,Responder
+M145,Strain B,Drug X,Batch 2,33.7,,Failed,Non-responder
+M146,Strain B,Drug X,Batch 2,35.8,8.09,Passed,Non-responder
+M147,Strain B,Drug X,Batch 2,32.4,8.85,Passed,Non-responder
+M148,Strain B,Drug X,Batch 2,32.5,9.39,Passed,Responder
+M149,Strain B,Drug X,Batch 2,32.9,8.55,Passed,Responder
+M150,Strain B,Drug X,Batch 2,33.0,7.11,Passed,Responder
+M151,Strain B,Drug X,Batch 2,44.5,,Failed,Responder
+M152,Strain B,Drug X,Batch 2,28.4,8.28,Passed,Responder
+M153,Strain B,Drug X,Batch 2,34.3,7.2,Passed,Non-responder
+M154,Strain B,Drug X,Batch 2,30.3,8.44,Passed,Responder
+M155,Strain B,Drug X,Batch 2,30.4,8.45,Passed,Non-responder
+M156,Strain B,Drug X,Batch 2,34.4,6.93,Passed,Responder
+M157,Strain B,Drug X,Batch 2,28.6,9.62,Passed,Non-responder
+M158,Strain B,Drug X,Batch 2,30.6,8.37,Passed,Non-responder
+M159,Strain B,Drug X,Batch 2,34.7,,Failed,Responder
+M160,Strain B,Drug X,Batch 2,32.6,8.77,Passed,Responder
