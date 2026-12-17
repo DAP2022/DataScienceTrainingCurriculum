@@ -1,4 +1,4 @@
-"""Instructor-only: regenerate the synthetic mouse-study CSVs.
+"""regenerate the synthetic mouse-study CSVs.
 This deliberately embeds QC issues and a pooled association reversal.
 Running this overwrites the companion synthetic CSV files.
 """
