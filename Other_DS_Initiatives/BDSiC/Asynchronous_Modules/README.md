@@ -4,7 +4,7 @@ Our kick-off meeting is on Tuesday January 5, 2027 at 10am Eastern.
 
 You are welcome to start the asynchronous curriculum in advance! To begin, follow the instructions in the [Getting Started in Colab](https://scribehow.com/o/fjjWYrt2RFGcNRjQ5s-dzw/viewer/Getting_Started_in_Google_Colab__tFinCaR3SZaj6-abGB8W0A) ScribeHow to download the Jupyter notebook for the first module from GitHub and get started in Colab. Read on or view the course syllabus for further details about the asynchronous curriculum.
 
-## Tuesday, January 5th - Friday, January 8th: Foundational Data Science Competencies (Asynchronous). 
+## Tuesday, January 5th - Friday, January 8th: Foundational Data Science Competencies (Asynchronous)
 This introductory component is designed to ensure that all participants have the foundational data science competencies necessary to engage fully in the residential program, regardless of their prior experience.
 * Program Kickoff: We will hold a mandatory virtual kickoff meeting on Tuesday, January 5, to introduce participants, review the program structure and expectations, and answer questions.
 * Asynchronous Learning: All remaining instructional materials will be delivered asynchronously, allowing participants to work through the content at their own pace. We will host virtual office hours each day.
