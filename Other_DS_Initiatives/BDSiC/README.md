@@ -23,6 +23,7 @@ Turn a biomedical problem into an answerable question|Turn your analysis into a 
 ||GWAS as a model data-science pipeline	Investigate, challenge, revise|||
 
 # From Tuesday, January 5- Friday, January 8: Asynchronous work
+- [Asynchronous Folder with notebooks](./Asynchronous_Modules)
 - Instructional materials will be delivered asynchronously, allowing participants to work through the content at their own pace. We will host virtual office hours each day.
 - Participants may complete and submit assignments at any time before each day’s deadline of 11:59pm. Assignments will be evaluated the next morning, after the deadline.
 
