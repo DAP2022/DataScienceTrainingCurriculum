@@ -22,4 +22,25 @@ Turn a biomedical problem into an answerable question|Turn your analysis into a 
 |Core hypothesis-testing concepts	Course |	Develop, refine & pitch a project|Reproducibility, GitHub, scientific storytelling|Present findings at the online symposium |
 ||GWAS as a model data-science pipeline	Investigate, challenge, revise|||
 
+# From Tuesday, January 5- Friday, January 8: Asynchronous work
+- Instructional materials will be delivered asynchronously, allowing participants to work through the content at their own pace. We will host virtual office hours each day.
+- Participants may complete and submit assignments at any time before each day’s deadline of 11:59pm. Assignments will be evaluated the next morning, after the deadline.
 
+# From Sunday, January 10 - Friday, January 22nd: in-person at Highseas (Bar Harbor, Maine)
+- Arrival on Sunday, January 10th between 2:30-5:00pm
+- Departure on Friday, January 22nd will be between 12:30-2:30pm
+- Each workday, Mon-Fri, will have the following scheme:
+    |Block|Time|
+    |:---:|:---:|
+  |A|8:30-10:00|
+  |Break|10:00-10:30am|
+  |B|10:30-12:00|
+  |Lunch|12:00-1:00pm|
+  |C|1:00-2:30pm|
+  |Afternoon Break|2:30-4:00pm|
+  |Specials|4:00-5:00pm|
+  |Dinner|5:00-6:00pm|
+  |D|6:00-7:30pm|
+
+- Each day from 2:30-4:00 there will be a substantial break that will allow you to visit the YMCA or go for a walk etc. We will be providing transportation to the YMCA. 
+- on the Sat/Sun, we have one scheduled outing at 10am on Saturday and will schedule a visit to Acadia as weather allows. Please bring warm clothing.
