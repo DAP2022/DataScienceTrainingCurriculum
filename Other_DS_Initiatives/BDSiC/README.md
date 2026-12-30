@@ -42,5 +42,10 @@ Turn a biomedical problem into an answerable question|Turn your analysis into a 
   |Dinner|5:00-6:00pm|
   |D|6:00-7:30pm|
 
-- Each day from 2:30-4:00 there will be a substantial break that will allow you to visit the YMCA or go for a walk etc. We will be providing transportation to the YMCA. 
+- Each day from 2:30-4:00 there will be a substantial break that will allow you to visit the YMCA or go for a walk etc. We will be providing transportation to the YMCA.
+- There will be a small handful of submissions at set times (see syllabus for details)
 - on the Sat/Sun, we have one scheduled outing at 10am on Saturday and will schedule a visit to Acadia as weather allows. Please bring warm clothing.
+
+# From Monday, January 25-Thursday, January 28: Asynchronous prep for online symposium
+- Your final presentation will be a 10 minute presentation at the symposium on **Thursday, January 28**
+- During these four days, you will work on your final paper, GitHub site, and presentation. 
