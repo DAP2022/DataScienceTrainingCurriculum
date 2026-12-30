@@ -26,6 +26,10 @@ Turn a biomedical problem into an answerable question|Turn your analysis into a 
 - [Asynchronous Folder with notebooks](./Asynchronous_Modules)
 - Instructional materials will be delivered asynchronously, allowing participants to work through the content at their own pace. We will host virtual office hours each day.
 - Participants may complete and submit assignments at any time before each day’s deadline of 11:59pm. Assignments will be evaluated the next morning, after the deadline.
+- Day 1 corresponds to Tuesday, January 5
+- Day 2 corresponds to Wednesday, January 6
+- Day 3 corresponds to Thursday, January 7
+- Day 4 corresponds to Friday, January 8
 
 # From Sunday, January 10 - Friday, January 22nd: in-person at Highseas (Bar Harbor, Maine)
 - Arrival on Sunday, January 10th between 2:30-5:00pm
