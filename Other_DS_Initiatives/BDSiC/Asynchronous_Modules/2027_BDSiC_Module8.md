@@ -45,3 +45,25 @@ All of the code and results should be contained in one Jupyter notebook and shou
 
 ## 1a. Datasets
 Please use one of the following datasets for your analysis:
+1. [Simulated Mouse Study](https://raw.githubusercontent.com/DAP2022/DataScienceTrainingCurriculum/refs/heads/main/Other_DS_Initiatives/BDSiC/Datasets/mouse_study_clean.csv)  
+    * 160 adult mice from two hypothetical strains
+    * Each animal was assigned to Control or Drug X in the simulation
+    * Batch is the day-7 assay batch
+        * 20 animals from each strain per treatment, per assay batch.
+    * Measures:
+        * Baseline body weight precedes treatment;
+        * a normalized log₂ gene-expression measure is recorded on day 7;
+        * response is a binary day-28 endpoint.
+    
+    One row represents one mouse.
+
+    | Variable | Meaning |
+    | --- | --- |
+    | Mouse_ID | Unique animal identifier |
+    | Mouse_Strain | Strain A or B |
+    | Treatment_Group | Control or Drug X |
+    | Batch | Assay batch |
+    | Body_Weight_g | Baseline weight, grams |
+    | Gene_Expression | Day-7 normalized log₂ expression |
+    | Assay_status | Passed or Failed (day-7 assay) |
+    | Response_Day28 | Responder or Non-responder |
