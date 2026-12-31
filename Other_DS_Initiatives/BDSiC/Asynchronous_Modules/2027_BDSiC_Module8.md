@@ -67,3 +67,43 @@ Please use one of the following datasets for your analysis:
     | Gene_Expression | Day-7 normalized log₂ expression |
     | Assay_status | Passed or Failed (day-7 assay) |
     | Response_Day28 | Responder or Non-responder |
+
+2.  [Dataset adapted from the Minority Health County Index](https://github.com/DAP2022/DataScienceTrainingCurriculum/raw/refs/heads/main/Other_DS_Initiatives/BDSiC/Asynchronous_Modules/Data/MHI_2022_US_county_modified.csv)  
+Original Source: [Office of Minority Health](https://minorityhealth.hhs.gov/minority-health-index)
+
+    One row represents one US county.
+    | Variable or Abbreviation | Description | Measure |
+    | --- | --- | --- |
+    | STATE | State name | Geography |
+    | ST_ABBR | State abbreviation | Geography |
+    | COUNTY | County name | Geography |
+    | E_TOTPOP | Total Population | Estimate |
+    | E_HU | Housing units | Estimate | 
+    | E_HH | Households | Estimate | 
+    | EP_POV150 | Persons below 150% of federal poverty line | Percentage Estimate | 
+    | EP_UNEMP | Civilian age 16+ unemployed | Percentage Estimate | 
+    | EP_HBURD | Housing cost-burdened occupied housing units with annual income less than $75,000 (30%+ of income spent on housing costs) | Percentage Estimate | 
+    | EP_NOHSDP | Persons age 25+ with no high school diploma | Percentage Estimate | 
+    | EP_UNINSUR | Persons without health insurance | Percentage Estimate | 
+    | EP_AGE65 | Persons age 65 and older | Percentage Estimate | 
+    | EP_AGE17 | Persons age 17 and younger | Percentage Estimate | 
+    | EP_DISABL | Civilian noninstitutionalized population with a disability | Percentage Estimate |
+    | EP_SNGPNT | Single parent household with children under 18 | Percentage Estimate | 
+    | EP_AIAN | American Indian and Alaska Native, not Hispanic or Latino | Percentage Estimate | 
+    | EP_ASIAN | Asian, not Hispanic or Latino | Percentage Estimate | 
+    | EP_AFAM | African American or Black, not Hispanic or Latino | Percentage Estimate | 
+    | EP_NHPI | Native Hawaiian/Pacific Islander, not Hispanic or Latino | Percentage Estimate | 
+    | EP_HISP | Hispanic or Latino/a | Percentage Estimate | 
+    | EP_TWOMORE | Two or more races, not Hispanic or Latino | Percentage Estimate | 
+    | EP_OTHERRACE | Some Other Race Alone, not Hispanic or Latino | Percentage Estimate | 
+    | EP_MUNIT | Housing in structures with 10 or more units | Percentage Estimate | 
+    | EP_MOBILE | Mobile homes | Percentage Estimate | 
+    | EP_CROWD | At household level (occupied housing units), more people than rooms | Percentage Estimate | 
+    | EP_NOVEH | Households with no vehicle available | Percentage Estimate | 
+    | EP_GROUPQ | Persons in group quarters | Percentage Estimate | 
+    | R_HOSP | Hospitals per 100,000 | Rate | 
+    | R_PCP | Primary care physicians | Rate | 
+    | R_CARDIO | Total Cardiovascular Disease Death Rate per 100,000 | Rate | 
+    | ER_DIAB | Diagnosed Diabetes; Total per 100,000; Adults Aged 20+ Years | Estimated Rate | 
+    | EP_NOINT | Households with no Internet access | Percentage Estimate | 
+
