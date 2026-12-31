@@ -30,6 +30,6 @@ This introductory component is designed to ensure that all participants have the
 | Day 3 | Intro to Pandas & DataFrames | Modules; read_csv; DataFrames; shape; subsetting | [Module 5.1](./2027_BDSiC_Module5_1.ipynb), [Module 5.2](./2027_BDSiC_Module5_2.ipynb) |
 | Day 3 | Descriptive Statistics & Visualization | Center and spread; mean/median/mode; SD/IQR/range; groupby; categorical and quantitative variables; Data to Viz; histograms; scatter plots; bar plots | [Module 6.1](./2027_BDSiC_Module6_1.ipynb), [Module 6.2](./2027_BDSiC_Module6_2.ipynb) |
 | Day 4	| Statistical Thinking & Hypothesis Testing | Hypothesis testing framework; Null/alternative hypotheses; p-values; confidence intervals; Type I/II errors; power; sensitivity/specificity | COMING SOON! ETA:noon, Dec 31 |
-| Day 4 | Data Science Readiness Notebook | Small integrated biological dataset combining Python + statistics + visualization | COMING SOON! ETA:noon, Dec 31|
+| Day 4 | Data Science Readiness Notebook | Small integrated biological dataset combining Python + statistics + visualization | COMING SOON! ETA: 2pm, Dec 31|
 
 All instructional videos are linked in the Jupyter notebooks, but are also available in a [Zoom Clips playlist](https://jacksonlab.zoom.us/clips/share/play-list/9122b51d437540d5a51ff7a1a1e0f425).
