@@ -68,7 +68,20 @@ Please use one of the following datasets for your analysis:
     | Assay_status | Passed or Failed (day-7 assay) |
     | Response_Day28 | Responder or Non-responder |
 
-2.  [Dataset adapted from the Minority Health County Index](https://github.com/DAP2022/DataScienceTrainingCurriculum/raw/refs/heads/main/Other_DS_Initiatives/BDSiC/Asynchronous_Modules/Data/MHI_2022_US_county_modified.csv)  
+2. [Malaria Maize](https://raw.githubusercontent.com/DAP2022/DataScienceTrainingCurriculum/refs/heads/main/Other_DS_Initiatives/BDSiC/Asynchronous_Modules/Data/malariaMaize.csv)  
+Source: [Yeshiwondim, McCann, Kiszewski, & Ye-Ebiyo. (2005).](https://www.researchgate.net/publication/7544280_New_evidence_of_the_effects_of_agro-ecologic_change_on_malaria_transmission)
+
+    One row representes one village.
+    | Variable | Meaning |
+    | --- | --- |
+    | Village | Name of village in the Bure District of northwestern Ethiopia | 
+    | Maize_yield | Yield of cultivated maize (high, medium, low) |
+    | Mean\_elevation\_m | Mean village elevation in meters |
+    | Person_years | Person-years is measurement unit that combines the number of people in a study with the amount of time each person is observed (3 years in this case) | 
+    | Malaria_cases | Number of malaria cases observed over 3 years (1997-1999) |
+    | Incidence_Rate | Malaria incidence per 10,000 person-years| 
+
+3.  [Dataset adapted from the Minority Health County Index](https://github.com/DAP2022/DataScienceTrainingCurriculum/raw/refs/heads/main/Other_DS_Initiatives/BDSiC/Asynchronous_Modules/Data/MHI_2022_US_county_modified.csv)  
 Original Source: [Office of Minority Health](https://minorityhealth.hhs.gov/minority-health-index)
 
     One row represents one US county.
