@@ -1,13 +1,13 @@
 # BDSiC Asynchronous Module 8: Data Science Readiness
 ---
 ## Module Overview
-### How to Use This Notebook
+### How to Complete this Module
 
-This notebook contains all of the content and activities for Module 7.
+Completion of this module is due by 11:59pm on Friday, January 8, 2027. 
 
-We recommend working through the notebook from top to bottom, and completing all associated activities. Any activity will be indicated by the bolded heading Activity.
+You can create your own notebook or use the project template as a starting point.
 
-Completion of this notebook is due by 11:59pm on Friday, January 8, 2027. Saving the notebook in your shared Google Drive folder is sufficient for submission. Instructors will check for completeness and accuracy.
+Saving the notebook in your shared Google Drive folder is sufficient for submission.
 
 ### AI Use Policy
 
@@ -42,8 +42,6 @@ All of the code and results should be contained in one Jupyter notebook and shou
 * Include justifications for key coding and scientific decisions
 * Text in markdown cells should be formatted cleanly to make it easy to identify sections of analysis
 * At least one of the coding steps listed above should be outlined in pseudocode in a text block directly before the relevant coding block
-
-If you would like, you are welcome to use the project template as a starting point.
 
 ## 1a. Datasets
 Please use one of the following datasets for your analysis:
