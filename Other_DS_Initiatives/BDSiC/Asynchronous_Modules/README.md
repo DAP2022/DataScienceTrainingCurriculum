@@ -15,7 +15,7 @@ This introductory component is designed to ensure that all participants have the
 * Daily Assignments: Each day (January 5–8) will have a required assignment corresponding to that day's scheduled content. Participants may complete and submit assignments at any time before each day’s deadline of 11:59pm. Assignments will be evaluated the next morning, after the deadline.
 * Demonstrating Prior Competency: Participants who are already familiar with the material, whether through formal coursework, independent study, or other experiences, may demonstrate their competency by completing the required assignments without reviewing the associated instructional materials.
 * Readiness for the Residential Program: All participants must demonstrate foundational competency through the required assignments before beginning the residential program. Participants who do not initially meet the minimum expectations may be asked to complete targeted supplemental work to ensure they are adequately prepared.
-* for 2027: 
+* For 2027: 
   - Day 1 corresponds to Tuesday, January 5
   - Day 2 corresponds to Wednesday, January 6
   - Day 3 corresponds to Thursday, January 7
